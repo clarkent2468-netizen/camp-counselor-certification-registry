@@ -1,0 +1,1 @@
+# camp-counselor-certification-registry
